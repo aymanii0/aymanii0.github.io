@@ -103,3 +103,5 @@ ul{list-style:none;margin:0;padding:0}
 }
 @media (max-width:360px){.hd .btn-sm{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+#works .grid > .card:not(:first-child):not(:last-child) { order: 1; }
