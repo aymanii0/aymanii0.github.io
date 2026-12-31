@@ -63,9 +63,9 @@
     /* soft vignette so the photo's square edges melt into the page */
     var r0 = f.d * 0.62, r1 = f.d * 1.18;
     var g = ctx.createRadialGradient(f.w / 2, f.h * (f.w < 600 ? 0.38 : 0.50), r0, f.w / 2, f.h * (f.w < 600 ? 0.38 : 0.50), r1);
-    g.addColorStop(0, 'rgba(6,10,20,0)');
-    g.addColorStop(0.55, 'rgba(6,10,20,0.30)');
-    g.addColorStop(1, 'rgba(6,10,20,0.92)');
+    g.addColorStop(0, 'rgba(18,16,13,0)');
+    g.addColorStop(0.55, 'rgba(18,16,13,0.30)');
+    g.addColorStop(1, 'rgba(18,16,13,0.92)');
     ctx.fillStyle = g;
     ctx.fillRect(0, 0, f.w, f.h);
   }
