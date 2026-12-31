@@ -79,7 +79,7 @@
   }
 
   function target() {
-    var t = (progress() - 0.005) / 0.60;
+    var t = (progress() - 0.55) / 0.35;
     t = Math.min(1, Math.max(0, t));
     return t * t * (3 - 2 * t);           /* smoothstep */
   }
